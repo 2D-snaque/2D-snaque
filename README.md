@@ -39,6 +39,6 @@ Simulated the converter in MATLAB and LTspice. Compared Ziegler-Nichols closed-l
 
 **Tools:** KiCad, LTspice, MATLAB/Simulink, STM32Cube suite
 **Areas:** Analog circuit design, PCB design, converter simulation, control basics
-**Embedded:** Bare-metal programming on ATmega328P ([registers/timers/ADC, whichever you actually did])
+**Embedded:** Bare-metal programming on ATmega328P (registers, timers, PWM)
 
 <!-- Do not list a skill you could not explain in an interview. -->
