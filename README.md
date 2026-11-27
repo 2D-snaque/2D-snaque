@@ -1,4 +1,4 @@
-# Hi, I'm [Rafel Milvin Thattil]
+# Hi, I'm Rafel Milvin Thattil
 
 EEE undergrad at VIT Vellore 2029 | Power electronics, instrumentation, mixed-signal design
 Member of the [RoverX team](https://www.teamroverx.com/), where I design and validate the electronics of the Rover.
