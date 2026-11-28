@@ -16,12 +16,12 @@ Contact: rafelmilvinthattil@gmail.com
 
 ## Projects
 
-### 1. Overcurrent Protection PCB
+### 1. [Overcurrent Protection PCB](https://github.com/2D-snaque/overcurrent-protection/blob/main/README.md)
 Designed in KiCad, simulated in LTspice. Detects overcurrent with an inline current sensor and trips using a discrete analog control circuit (op-amp + BJT logic).
 **What I learned:** Handling high power, working with SMD components, BJT biasing and Design for Manufacturing
 **Status:** Simulated, bench testing pending
 
-### 2. PID Control of a SEPIC Converter
+### 2. [PID Control of a SEPIC Converter](https://github.com/2D-snaque/pid-control-sepic-converter)
 Simulated the converter in MATLAB and LTspice. Compared Ziegler-Nichols closed-loop tuning against MATLAB's plant identification and tuning tools.
 **What I learned:** State Space analysis and linearization of DC DC converters. Watching how the different control gains affected the plant gave me an intuition as to how it works
 **Status:** Simulation only
@@ -33,7 +33,7 @@ Simulated the converter in MATLAB and LTspice. Compared Ziegler-Nichols closed-l
 
 ### Planned
 - DC clamp meter (Hall-effect sensing, signal conditioning)
-- Simple oscilloscope using a laptop's analog audio input
+- DC Buck Converter with custom compensation 
 
 ## Skills
 
