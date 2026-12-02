@@ -1,6 +1,6 @@
 # Hi, I'm Rafel Milvin Thattil
 
-EEE undergrad at VIT Vellore 2029 | Power electronics, instrumentation, mixed-signal design|
+EEE undergrad at VIT Vellore 2029 | Power electronics, Machines, Instrumentation|
 Member of the [RoverX team](https://www.teamroverx.com/), where I design and validate the electronics of the Rover.
 
 Looking for: Internships and learning opportunities 
